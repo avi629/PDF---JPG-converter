@@ -1,0 +1,44 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #63b7e4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  width: 600px;
+  background: #fcb7b7;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+.upload-box {
+  margin-top: 20px;
+  padding: 15px;
+  border: 1px dashed #aaa;
+  border-radius: 10px;
+  background: #fafafa;
+}
+
+button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  border: none;
+  background: #0078ff;
+  color: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0dff00;
+}
+
+#jpgOutput img {
+  max-width: 100%;
+  margin-top: 10px;
+}
